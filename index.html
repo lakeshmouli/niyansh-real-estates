@@ -7,7 +7,7 @@
   <meta name="description" content="Explore residential plots, gated community villas, and commercial properties across Rajahmundry, Diwancheruvu, Rajanagaram, Morampudi, Bommuru, Kovvur, Kakinada, Samalkota, and Peddapuram." />
   <link rel="canonical" href="https://www.niyanshrealestates.co.in/" />
   <meta property="og:title" content="Niyansh Real Estates | Rajahmundry & East Godavari" />
-  <meta property="og:description" content="Verified residential plots, villas, and commercial real estate with transparent pricing and legal documentation support." />
+  <meta property="og:description" content="Verified residential plots, villas, and commercial real estate with transparent pricing, interactive 3D plot viewer, and legal documentation support." />
   <meta property="og:url" content="https://www.niyanshrealestates.co.in/" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -84,7 +84,7 @@
     .brand-name { font-weight: 800; letter-spacing: 0.04em; font-size: 18px; line-height: 1.1; }
     .brand-sub { font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--amber-light); font-weight: 700; }
 
-    nav.desktop-nav { display: flex; align-items: center; gap: 24px; font-size: 14px; font-weight: 500; color: var(--muted); }
+    nav.desktop-nav { display: flex; align-items: center; gap: 22px; font-size: 14px; font-weight: 500; color: var(--muted); }
     nav.desktop-nav a:hover { color: var(--amber-light); }
 
     .nav-actions { display: flex; align-items: center; gap: 10px; }
@@ -118,7 +118,7 @@
 
     /* Hero 3D Section */
     .hero {
-      padding: 138px 0 88px;
+      padding: 138px 0 84px;
       position: relative;
       perspective: 1200px;
     }
@@ -188,6 +188,168 @@
     h2.section-title { font-size: clamp(1.75rem, 3vw, 2.45rem); line-height: 1.15; margin-bottom: 8px; }
     .section-sub { color: var(--muted); font-size: 14.5px; max-width: 620px; }
 
+    /* Interactive 3D / 360° Elevated Plot Viewer */
+    .viewer-shell {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.18), transparent 45%),
+        radial-gradient(circle at 50% 80%, rgba(16, 185, 129, 0.14), transparent 55%),
+        linear-gradient(180deg, #0b1a2e 0%, #06131c 58%, #040d14 100%);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow-3d);
+    }
+    .viewer-topbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+      padding: 16px 22px;
+      background: rgba(2, 6, 23, 0.72);
+      border-bottom: 1px solid var(--border);
+    }
+    .viewer-stage {
+      position: relative;
+      height: 430px;
+      perspective: 1100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      cursor: grab;
+      user-select: none;
+      touch-action: none;
+      background:
+        radial-gradient(ellipse at 50% 85%, rgba(22, 101, 52, 0.28), transparent 62%),
+        repeating-linear-gradient(90deg, rgba(148, 163, 184, 0.04) 0 1px, transparent 1px 44px),
+        repeating-linear-gradient(0deg, rgba(148, 163, 184, 0.04) 0 1px, transparent 1px 44px);
+    }
+    .viewer-stage:active { cursor: grabbing; }
+    .viewer-hint {
+      position: absolute; top: 14px; left: 16px;
+      background: rgba(2, 6, 23, 0.72); border: 1px solid var(--border);
+      color: #e2e8f0; font-size: 11.5px; padding: 5px 12px; border-radius: 999px;
+      pointer-events: none; z-index: 10;
+    }
+    .plot-world {
+      position: relative;
+      width: 260px;
+      height: 260px;
+      transform-style: preserve-3d;
+      transition: transform 0.08s linear;
+    }
+    /* Ground cast shadow underneath floating plot slab */
+    .plot-shadow {
+      position: absolute;
+      width: 260px; height: 260px;
+      left: 0; top: 0;
+      background: radial-gradient(circle, rgba(0, 0, 0, 0.88) 45%, rgba(0, 0, 0, 0.52) 72%, transparent 80%);
+      transform: translateZ(-78px) scale(0.98);
+      filter: blur(8px);
+      pointer-events: none;
+    }
+    /* Top grass surface */
+    .plot-top {
+      position: absolute;
+      width: 260px; height: 260px;
+      left: 0; top: 0;
+      transform: translateZ(20px);
+      background:
+        radial-gradient(circle at 22% 28%, rgba(163, 230, 53, 0.42), transparent 40%),
+        radial-gradient(circle at 78% 72%, rgba(21, 128, 61, 0.45), transparent 42%),
+        repeating-linear-gradient(45deg, rgba(255,255,255,0.03) 0 4px, rgba(0,0,0,0.05) 4px 8px),
+        linear-gradient(135deg, #65a30d 0%, #4d7c0f 48%, #3f6212 100%);
+      border: 2.5px solid rgba(255, 255, 255, 0.92);
+      box-shadow: 0 0 18px rgba(255, 255, 255, 0.32), inset 0 0 28px rgba(0, 0, 0, 0.25);
+      transform-style: preserve-3d;
+    }
+    /* Extending white survey / boundary lines */
+    .boundary-line {
+      position: absolute;
+      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,0.92), rgba(255,255,255,0));
+      pointer-events: none;
+    }
+    .b-h1 { height: 2px; width: 420px; left: -80px; top: -1px; }
+    .b-h2 { height: 2px; width: 420px; left: -80px; bottom: -1px; }
+    .b-v1 { width: 2px; height: 420px; top: -80px; left: -1px; background: linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,0.92), rgba(255,255,255,0)); }
+    .b-v2 { width: 2px; height: 420px; top: -80px; right: -1px; background: linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,0.92), rgba(255,255,255,0)); }
+
+    /* Extruded layered soil sides (4 faces) */
+    .plot-side {
+      position: absolute;
+      background:
+        repeating-linear-gradient(180deg, #5c3a21 0 10px, #432818 10px 20px, #6f4e37 20px 30px, #2f1b10 30px 40px),
+        linear-gradient(180deg, #5c3a21, #2b180e);
+      border: 1px solid rgba(0, 0, 0, 0.35);
+      backface-visibility: visible;
+    }
+    .side-front {
+      width: 260px; height: 40px; left: 0; top: 240px;
+      transform: rotateX(-90deg);
+      transform-origin: center top;
+      filter: brightness(0.92);
+    }
+    .side-back {
+      width: 260px; height: 40px; left: 0; top: -20px;
+      transform: rotateX(90deg);
+      transform-origin: center bottom;
+      filter: brightness(0.75);
+    }
+    .side-left {
+      width: 40px; height: 260px; left: -20px; top: 0;
+      transform: rotateY(-90deg);
+      transform-origin: right center;
+      filter: brightness(0.8);
+    }
+    .side-right {
+      width: 40px; height: 260px; left: 240px; top: 0;
+      transform: rotateY(90deg);
+      transform-origin: left center;
+      filter: brightness(0.68);
+    }
+    .plot-bottom {
+      position: absolute;
+      width: 260px; height: 260px; left: 0; top: 0;
+      transform: translateZ(-20px);
+      background: #1f120a;
+    }
+
+    /* Floating Red Home Pin on top of plot */
+    .plot-pin-anchor {
+      position: absolute;
+      left: 50%; top: 50%;
+      width: 0; height: 0;
+      transform-style: preserve-3d;
+      transform: translateZ(20px);
+    }
+    .plot-pin {
+      position: absolute;
+      left: -26px; top: -64px;
+      width: 52px; height: 64px;
+      transform-origin: 50% 100%;
+      filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.55));
+      pointer-events: none;
+    }
+    .pin-pulse {
+      position: absolute;
+      left: -18px; top: -18px;
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      border: 2px solid rgba(239, 68, 68, 0.8);
+      animation: pinPulse 2s ease-out infinite;
+      pointer-events: none;
+    }
+    @keyframes pinPulse {
+      0% { transform: scale(0.4); opacity: 1; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+
+    .viewer-controls {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+      padding: 16px 22px;
+      background: rgba(2, 6, 23, 0.85);
+      border-top: 1px solid var(--border);
+    }
+    .control-group { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 12px; color: var(--muted); }
+    .control-group input[type="range"] { accent-color: var(--amber); width: 110px; }
+
     /* 3D Tilt Cards */
     .tilt-card {
       background: var(--card);
@@ -229,8 +391,8 @@
     .badge-emerald { background: rgba(16, 185, 129, 0.12); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.3); }
     .badge-amber { background: rgba(245, 158, 11, 0.12); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.3); }
     .prop-desc { font-size: 13px; color: var(--muted); }
-    .prop-actions { padding: 0 20px 20px; display: flex; gap: 10px; }
-    .prop-actions .btn { flex: 1; border-radius: 12px; }
+    .prop-actions { padding: 0 20px 20px; display: flex; gap: 8px; flex-wrap: wrap; }
+    .prop-actions .btn { flex: 1; border-radius: 12px; min-width: 88px; }
 
     /* Hubs Grid */
     .hubs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
@@ -345,6 +507,7 @@
       .stage-3d { height: 320px; }
       .prop-grid, .grid-3 { grid-template-columns: repeat(2, 1fr); }
       .footer-grid { grid-template-columns: repeat(2, 1fr); }
+      .viewer-stage { height: 380px; }
     }
     @media (max-width: 640px) {
       .prop-grid, .hubs-grid, .grid-3, .form-row, .conv-grid, .footer-grid { grid-template-columns: 1fr; }
@@ -352,9 +515,10 @@
       .hero { padding-top: 112px; }
       .float-main { width: 290px; }
       .float-back { display: none; }
+      .plot-world { transform: scale(0.8); }
     }
     @media (prefers-reduced-motion: reduce) {
-      .float-main, .float-badge { animation: none; }
+      .float-main, .float-badge, .pin-pulse { animation: none; }
       .reveal { opacity: 1; transform: none; }
       .tilt-card { transform: none !important; }
     }
@@ -375,11 +539,11 @@
       </a>
 
       <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#view3d">3D 360° Plot</a>
         <a href="#properties">Properties</a>
         <a href="#locations">Locations</a>
         <a href="#about">About</a>
         <a href="#pricing">Pricing</a>
-        <a href="#converter">Converter</a>
         <a href="#contact">Contact</a>
       </nav>
 
@@ -399,12 +563,13 @@
 
   <!-- Mobile Drawer -->
   <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="#view3d" onclick="closeMobileMenu()">3D 360° Plot View</a>
     <a href="#properties" onclick="closeMobileMenu()">Properties</a>
     <a href="#locations" onclick="closeMobileMenu()">Locations</a>
     <a href="#about" onclick="closeMobileMenu()">About Us</a>
-    <a href="#pricing" onclick="closeMobileMenu()">Pricing & Charges</a>
+    <a href="#pricing" onclick="closeMobileMenu()">Pricing &amp; Charges</a>
     <a href="#converter" onclick="closeMobileMenu()">Area Converter</a>
-    <a href="#compliance" onclick="closeMobileMenu()">Legal & DPDP</a>
+    <a href="#compliance" onclick="closeMobileMenu()">Legal &amp; DPDP</a>
     <a href="#contact" onclick="closeMobileMenu()">Contact</a>
   </div>
 
@@ -421,10 +586,10 @@
             Verified Land &amp; Properties Across <span>Rajahmundry</span> &amp; East Godavari
           </h1>
           <p class="hero-desc">
-            Explore residential open plots, gated community villas, and commercial sites across 9 key growth corridors. Transparent documentation, clear pricing breakdowns, and direct buyer/seller assistance.
+            Explore residential open plots, gated community villas, and commercial sites across key growth corridors. Preview plots in our interactive 3D / 360° elevated view with transparent pricing and direct buyer/seller assistance.
           </p>
           <div class="hero-cta">
-            <a href="#properties" class="btn btn-primary btn-square">Explore Properties</a>
+            <a href="#view3d" class="btn btn-primary btn-square">Open 3D 360° Plot View</a>
             <button type="button" class="btn btn-outline btn-square" onclick="openEnquiryModal('Buyer')">Buyer / Seller Enquiry</button>
           </div>
           <div class="hero-trust">
@@ -460,8 +625,77 @@
             <p style="font-size:12.5px;color:#94a3b8;">Residential Plots, Villas &amp; NH-16 Commercial Sites</p>
           </div>
           <div class="float-card float-badge">
-            <div style="font-size:11px;color:#6ee7b7;font-weight:700;">9 ACTIVE CORRIDORS</div>
+            <div style="font-size:11px;color:#6ee7b7;font-weight:700;">11 ACTIVE CORRIDORS</div>
             <div style="font-size:13px;font-weight:700;">Rajahmundry to Kakinada</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 3D / 360° Plot Viewer -->
+    <section id="view3d" class="section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Interactive Visualization</span>
+            <h2 class="section-title serif">3D / 360° Elevated Plot View</h2>
+            <p class="section-sub">Drag to rotate 360°, adjust tilt and zoom, or click <strong>3D 360° View</strong> on any listing below. Visual is an illustrative 3D model.</p>
+          </div>
+        </div>
+
+        <div class="viewer-shell reveal">
+          <div class="viewer-topbar">
+            <div>
+              <strong id="viewerTitle" style="font-size:16px;color:#fff;">220 Sq. Yds Clear-Title Open Plot</strong>
+              <span id="viewerSub" style="display:block;font-size:12px;color:var(--amber-light);">Diwancheruvu • ₹44 Lakhs • East Facing</span>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-outline btn-sm" onclick="setPlotPreset(62, -40)">Corner</button>
+              <button type="button" class="btn btn-outline btn-sm" onclick="setPlotPreset(14, 0)">Top</button>
+              <button type="button" class="btn btn-outline btn-sm" onclick="setPlotPreset(78, 0)">Side</button>
+              <button type="button" id="autoRotateBtn" class="btn btn-primary btn-sm" onclick="toggleAutoRotate()">Auto-Rotate: ON</button>
+            </div>
+          </div>
+
+          <div class="viewer-stage" id="viewerStage" aria-label="Interactive 3D 360 degree plot viewer">
+            <span class="viewer-hint">Drag to rotate 360° • Scroll to zoom</span>
+            <div class="plot-world" id="plotWorld">
+              <div class="plot-shadow"></div>
+              <div class="plot-bottom"></div>
+              <div class="plot-side side-front"></div>
+              <div class="plot-side side-back"></div>
+              <div class="plot-side side-left"></div>
+              <div class="plot-side side-right"></div>
+              <div class="plot-top">
+                <div class="boundary-line b-h1"></div>
+                <div class="boundary-line b-h2"></div>
+                <div class="boundary-line b-v1"></div>
+                <div class="boundary-line b-v2"></div>
+                <div class="plot-pin-anchor" id="pinAnchor">
+                  <div class="pin-pulse"></div>
+                  <svg class="plot-pin" id="plotPinSvg" viewBox="0 0 64 80" role="img" aria-label="Plot location pin">
+                    <path d="M32 2C16.5 2 4 14.5 4 30c0 20 28 46 28 46s28-26 28-46C60 14.5 47.5 2 32 2z" fill="#ef4444" stroke="#ffffff" stroke-width="3"/>
+                    <circle cx="32" cy="29" r="14" fill="#ffffff"/>
+                    <path d="M23 30l9-8 9 8v8a1 1 0 0 1-1 1h-5v-6h-6v6h-5a1 1 0 0 1-1-1v-8z" fill="#ef4444"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="viewer-controls">
+            <div class="control-group">
+              <label for="zoomRange">Zoom</label>
+              <input id="zoomRange" type="range" min="0.65" max="1.35" step="0.02" value="0.98" oninput="updateViewerTransform()" />
+            </div>
+            <div class="control-group">
+              <label for="tiltRange">Tilt</label>
+              <input id="tiltRange" type="range" min="12" max="82" step="1" value="62" oninput="onSliderRotate()" />
+            </div>
+            <div class="control-group">
+              <span id="angleReadout">Yaw: -40° | Pitch: 62°</span>
+              <button type="button" class="btn btn-outline btn-sm" onclick="setPlotPreset(62, -40)">Reset View</button>
+            </div>
           </div>
         </div>
       </div>
@@ -499,6 +733,11 @@
                 <label for="propLocality">Locality *</label>
                 <select id="propLocality">
                   <option value="Diwancheruvu">Diwancheruvu</option>
+                  <option value="Kolamuru">Kolamuru</option>
+                  <option value="Konthamuru">Konthamuru</option>
+                  <option value="Gadala">Gadala</option>
+                  <option value="Palacharla">Palacharla</option>
+                  <option value="Srirampuram">Srirampuram</option>
                   <option value="Rajahmundry City">Rajahmundry City</option>
                   <option value="Morampudi">Morampudi</option>
                   <option value="Bommuru">Bommuru</option>
@@ -537,7 +776,7 @@
     </section>
 
     <!-- Featured Properties -->
-    <section id="properties" class="section-alt">
+    <section id="properties">
       <div class="container">
         <div class="section-head">
           <div>
@@ -548,8 +787,10 @@
           <div style="display:flex;align-items:center;gap:10px;">
             <label for="filterLocality" style="font-size:12.5px;color:var(--muted);font-weight:700;">Hub:</label>
             <select id="filterLocality" onchange="renderProperties()" style="background:#0f172a;border:1px solid var(--border);border-radius:12px;padding:10px 14px;font-size:13px;">
-              <option value="All">All Locations (9 Hubs)</option>
+              <option value="All">All Locations</option>
               <option value="Diwancheruvu">Diwancheruvu</option>
+              <option value="Konthamuru">Konthamuru</option>
+              <option value="Rajahmundry">Rajahmundry</option>
               <option value="Rajahmundry City">Rajahmundry City</option>
               <option value="Morampudi">Morampudi</option>
               <option value="Bommuru">Bommuru</option>
@@ -566,12 +807,12 @@
     </section>
 
     <!-- Key Operating Hubs -->
-    <section id="locations">
+    <section id="locations" class="section-alt">
       <div class="container">
         <div class="section-head">
           <div>
             <span class="section-kicker">Operating Corridors</span>
-            <h2 class="section-title serif">9 Strategic Hubs in East Godavari</h2>
+            <h2 class="section-title serif">Strategic Hubs in East Godavari</h2>
             <p class="section-sub">Select any corridor to filter matching plots, villas, or commercial sites.</p>
           </div>
         </div>
@@ -580,7 +821,7 @@
     </section>
 
     <!-- About & Services -->
-    <section id="about" class="section-alt">
+    <section id="about">
       <div class="container">
         <div class="section-head">
           <div>
@@ -607,7 +848,7 @@
     </section>
 
     <!-- Transparent Pricing & No Hidden Charges -->
-    <section id="pricing">
+    <section id="pricing" class="section-alt">
       <div class="container">
         <div class="section-head">
           <div>
@@ -653,7 +894,7 @@
     </section>
 
     <!-- Area Converter -->
-    <section id="converter" class="section-alt">
+    <section id="converter">
       <div class="container">
         <div class="form-box reveal">
           <span class="section-kicker">Quick Utility</span>
@@ -685,7 +926,7 @@
     </section>
 
     <!-- Legal, DPDP & Grievance Summary -->
-    <section id="compliance">
+    <section id="compliance" class="section-alt">
       <div class="container">
         <div class="section-head">
           <div>
@@ -718,7 +959,7 @@
     </section>
 
     <!-- Contact & Dynamic Buyer/Seller Form -->
-    <section id="contact" class="section-alt">
+    <section id="contact">
       <div class="container grid-2">
         <div>
           <span class="section-kicker">Get In Touch</span>
@@ -859,11 +1100,11 @@
         <div>
           <h4>Quick Links</h4>
           <ul>
+            <li><a href="#view3d">3D 360° Plot View</a></li>
             <li><a href="#properties">Featured Properties</a></li>
             <li><a href="#locations">Operating Hubs</a></li>
             <li><a href="#about">About Us</a></li>
             <li><a href="#pricing">Pricing &amp; Charges</a></li>
-            <li><a href="#converter">Area Converter</a></li>
           </ul>
         </div>
         <div>
@@ -937,6 +1178,11 @@
             <label for="modalLocality">Locality *</label>
             <select id="modalLocality">
               <option value="Diwancheruvu">Diwancheruvu</option>
+              <option value="Kolamuru">Kolamuru</option>
+              <option value="Konthamuru">Konthamuru</option>
+              <option value="Gadala">Gadala</option>
+              <option value="Palacharla">Palacharla</option>
+              <option value="Srirampuram">Srirampuram</option>
               <option value="Rajahmundry City">Rajahmundry City</option>
               <option value="Morampudi">Morampudi</option>
               <option value="Bommuru">Bommuru</option>
@@ -1038,8 +1284,8 @@
 
     const hubs = [
       { name: "Diwancheruvu", tag: "Prime Residential" },
-      { name: "Konthamuru",tag: "Open Plots" },
-      { name: "Rajahmundry",tag: "Open Plots" },
+      { name: "Konthamuru", tag: "Open Plots" },
+      { name: "Rajahmundry", tag: "Open Plots" },
       { name: "Rajanagaram", tag: "Growth Corridor" },
       { name: "Rajahmundry City", tag: "Urban Properties" },
       { name: "Morampudi", tag: "Commercial Hub" },
@@ -1051,7 +1297,7 @@
     ];
 
     function makePlotSvg(label, accent) {
-      const svg = `
+      return `
         <svg viewBox="0 0 400 220" role="img" aria-label="${label} illustrative architectural graphic" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <linearGradient id="bg_${accent.slice(1)}" x1="0" y1="0" x2="1" y2="1">
@@ -1067,7 +1313,6 @@
           <rect x="190" y="90" width="20" height="30" rx="2" fill="#0f172a" stroke="${accent}" stroke-width="1"/>
           <text x="200" y="182" text-anchor="middle" font-family="system-ui" font-size="11" fill="#cbd5e1">${label}</text>
         </svg>`;
-      return svg;
     }
 
     const defaultProperties = [
@@ -1108,6 +1353,90 @@
       properties = JSON.parse(localStorage.getItem("niyansh_properties_v3")) || defaultProperties;
     } catch {
       properties = defaultProperties;
+    }
+
+    /* Interactive 3D / 360° Plot Viewer State */
+    let pitch = 62;
+    let yaw = -40;
+    let autoRotate = true;
+    let dragging = false;
+    let lastX = 0, lastY = 0;
+
+    const viewerStage = document.getElementById("viewerStage");
+    const plotWorld = document.getElementById("plotWorld");
+    const pinAnchor = document.getElementById("pinAnchor");
+    const zoomRange = document.getElementById("zoomRange");
+    const tiltRange = document.getElementById("tiltRange");
+    const angleReadout = document.getElementById("angleReadout");
+
+    function updateViewerTransform() {
+      const z = parseFloat(zoomRange.value) || 1;
+      plotWorld.style.transform = `scale(${z}) rotateX(${pitch}deg) rotateZ(${yaw}deg)`;
+      // Keep the home pin upright facing the camera
+      pinAnchor.style.transform = `translateZ(20px) rotateZ(${-yaw}deg) rotateX(${-pitch}deg)`;
+      const normYaw = Math.round(((yaw % 360) + 540) % 360 - 180);
+      angleReadout.textContent = `Yaw: ${normYaw}° | Pitch: ${Math.round(pitch)}°`;
+    }
+
+    function setPlotPreset(p, y) {
+      pitch = p;
+      yaw = y;
+      tiltRange.value = p;
+      updateViewerTransform();
+    }
+
+    function onSliderRotate() {
+      pitch = parseFloat(tiltRange.value);
+      updateViewerTransform();
+    }
+
+    function toggleAutoRotate() {
+      autoRotate = !autoRotate;
+      document.getElementById("autoRotateBtn").textContent = `Auto-Rotate: ${autoRotate ? "ON" : "OFF"}`;
+    }
+
+    function loadPlotIn3D(id) {
+      const prop = properties.find(p => p.id === id);
+      if (!prop) return;
+      document.getElementById("viewerTitle").textContent = prop.title;
+      document.getElementById("viewerSub").textContent = `${prop.locality} • ${prop.price} • ${prop.size}`;
+      document.getElementById("view3d").scrollIntoView({ behavior: "smooth" });
+      setPlotPreset(62, -35);
+    }
+
+    viewerStage.addEventListener("pointerdown", (e) => {
+      dragging = true;
+      lastX = e.clientX;
+      lastY = e.clientY;
+      viewerStage.setPointerCapture(e.pointerId);
+    });
+    viewerStage.addEventListener("pointermove", (e) => {
+      if (!dragging) return;
+      const dx = e.clientX - lastX;
+      const dy = e.clientY - lastY;
+      lastX = e.clientX;
+      lastY = e.clientY;
+      yaw += dx * 0.55;
+      pitch = Math.max(12, Math.min(82, pitch - dy * 0.35));
+      tiltRange.value = Math.round(pitch);
+      updateViewerTransform();
+    });
+    viewerStage.addEventListener("pointerup", () => { dragging = false; });
+    viewerStage.addEventListener("pointercancel", () => { dragging = false; });
+    viewerStage.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      let z = parseFloat(zoomRange.value) + (e.deltaY < 0 ? 0.05 : -0.05);
+      z = Math.max(0.65, Math.min(1.35, z));
+      zoomRange.value = z.toFixed(2);
+      updateViewerTransform();
+    }, { passive: false });
+
+    function animatePlot() {
+      if (autoRotate && !dragging && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        yaw += 0.25;
+        updateViewerTransform();
+      }
+      requestAnimationFrame(animatePlot);
     }
 
     function renderHubs() {
@@ -1171,7 +1500,8 @@
               </div>
             </div>
             <div class="prop-actions">
-              <a href="tel:+917013795769" class="btn btn-outline btn-sm">Call Now</a>
+              <button type="button" class="btn btn-outline btn-sm" onclick="loadPlotIn3D(${prop.id})">3D 360°</button>
+              <a href="tel:+917013795769" class="btn btn-outline btn-sm">Call</a>
               <button type="button" class="btn btn-primary btn-sm" onclick="openEnquiryForProperty(${prop.id})">Enquire</button>
             </div>
           </article>
@@ -1275,7 +1605,9 @@
         document.getElementById("adminToggleBtn").textContent = "Logout";
         document.getElementById("adminPanel").scrollIntoView({ behavior: "smooth" });
         renderProperties();
-      } 
+      } else {
+        alert("Incorrect administrator PIN.");
+      }
     }
 
     function addProperty(e) {
@@ -1373,7 +1705,7 @@
             <li><strong>Officer:</strong> Grievance Officer, Niyansh Real Estates</li>
             <li><strong>Email:</strong> sales@niyanshrealestates.co.in</li>
             <li><strong>Phone:</strong> +91 70137 95769</li>
-            <li><strong>Address:</strong>  Madhuranagar, Diwancheruvu, Rajanagaram, Rajahmundry, East Godavari – 533296</li>
+            <li><strong>Address:</strong> Madhuranagar, Diwancheruvu, Rajanagaram, Rajahmundry, East Godavari – 533296</li>
             <li><strong>Timeline:</strong> Acknowledgement within 48 hours; resolution typically within 30 days.</li>
           </ul>`
       },
@@ -1385,7 +1717,7 @@
           <h4>2. External Action Links</h4>
           <p>External connections are triggered only when you click phone dialer links (<code>tel:</code>), email links (<code>mailto:</code>), or WhatsApp enquiry links (<code>wa.me</code>).</p>
           <h4>3. Image Attribution</h4>
-          <p>Default property visuals are original inline SVG architectural illustrations created for Niyansh Real Estates and labeled as illustrative. Admin-uploaded photos must be owned or licensed by the uploader.</p>`
+          <p>Default property visuals and the 3D plot viewer are original inline SVG/CSS illustrations created for Niyansh Real Estates and labeled as illustrative. Admin-uploaded photos must be owned or licensed by the uploader.</p>`
       }
     };
 
@@ -1459,6 +1791,8 @@
     renderProperties();
     convertArea();
     bindTiltCards();
+    updateViewerTransform();
+    animatePlot();
     try {
       if (!localStorage.getItem("niyansh_cookie_consent")) showCookieBanner();
     } catch {}
