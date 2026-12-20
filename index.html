@@ -1,0 +1,1467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Niyansh Real Estates | Verified Plots & Properties in Rajahmundry & East Godavari</title>
+  <meta name="description" content="Explore residential plots, gated community villas, and commercial properties across Rajahmundry, Diwancheruvu, Rajanagaram, Morampudi, Bommuru, Kovvur, Kakinada, Samalkota, and Peddapuram." />
+  <link rel="canonical" href="https://www.niyanshrealestates.co.in/" />
+  <meta property="og:title" content="Niyansh Real Estates | Rajahmundry & East Godavari" />
+  <meta property="og:description" content="Verified residential plots, villas, and commercial real estate with transparent pricing and legal documentation support." />
+  <meta property="og:url" content="https://www.niyanshrealestates.co.in/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#020617" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f59e0b'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-size='38' font-weight='900' fill='%23020617'%3EN%3C/text%3E%3C/svg%3E" />
+
+  <style>
+    :root {
+      --bg: #020617;
+      --bg-elevated: #0b1224;
+      --card: rgba(15, 23, 42, 0.78);
+      --card-solid: #0f172a;
+      --border: rgba(148, 163, 184, 0.16);
+      --border-glow: rgba(245, 158, 11, 0.48);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --amber: #f59e0b;
+      --amber-light: #fbbf24;
+      --emerald: #10b981;
+      --danger: #ef4444;
+      --radius: 18px;
+      --shadow-3d: 0 24px 60px -15px rgba(0, 0, 0, 0.65);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(245, 158, 11, 0.12), transparent 36%),
+        radial-gradient(circle at 85% 22%, rgba(16, 185, 129, 0.08), transparent 32%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    img, svg { display: block; max-width: 100%; }
+
+    .container { max-width: 1220px; margin: 0 auto; padding: 0 22px; }
+    .serif { font-family: Georgia, "Times New Roman", serif; }
+
+    /* Scroll Progress Bar */
+    #scrollProgress {
+      position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+      background: linear-gradient(90deg, var(--amber), var(--emerald));
+      z-index: 1200;
+      box-shadow: 0 0 12px rgba(245, 158, 11, 0.65);
+    }
+
+    /* Header */
+    header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 900;
+      background: rgba(2, 6, 23, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-mark {
+      width: 42px; height: 42px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--amber-light), #d97706);
+      color: #020617; font-weight: 900; font-size: 22px;
+      display: grid; place-items: center;
+      box-shadow: 0 10px 24px rgba(245, 158, 11, 0.28);
+      transform: perspective(400px) rotateY(-8deg);
+    }
+    .brand-name { font-weight: 800; letter-spacing: 0.04em; font-size: 18px; line-height: 1.1; }
+    .brand-sub { font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--amber-light); font-weight: 700; }
+
+    nav.desktop-nav { display: flex; align-items: center; gap: 24px; font-size: 14px; font-weight: 500; color: var(--muted); }
+    nav.desktop-nav a:hover { color: var(--amber-light); }
+
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      border-radius: 999px; border: 1px solid var(--border);
+      padding: 10px 18px; font-size: 13px; font-weight: 700;
+      cursor: pointer; transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+      background: rgba(15, 23, 42, 0.8);
+    }
+    .btn:hover { transform: translateY(-1px); border-color: var(--amber); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--amber-light), var(--amber));
+      color: #020617; border-color: transparent;
+      box-shadow: 0 10px 25px rgba(245, 158, 11, 0.25);
+    }
+    .btn-primary:hover { box-shadow: 0 14px 30px rgba(245, 158, 11, 0.4); }
+    .btn-outline { background: transparent; color: var(--text); }
+    .btn-sm { padding: 8px 14px; font-size: 12px; }
+    .btn-danger { background: rgba(239, 68, 68, 0.16); color: #fca5a5; border-color: rgba(239, 68, 68, 0.35); }
+    .btn-square { border-radius: 12px; padding: 12px 22px; }
+
+    .mobile-toggle { display: none; width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--border); background: var(--card-solid); align-items: center; justify-content: center; cursor: pointer; }
+    .mobile-drawer {
+      display: none; position: fixed; top: 76px; left: 0; right: 0;
+      background: rgba(2, 6, 23, 0.97); border-bottom: 1px solid var(--border);
+      padding: 20px 22px; flex-direction: column; gap: 14px; z-index: 890;
+    }
+    .mobile-drawer.open { display: flex; }
+    .mobile-drawer a { padding: 10px 0; border-bottom: 1px solid rgba(148, 163, 184, 0.1); font-weight: 600; color: var(--text); }
+
+    /* Hero 3D Section */
+    .hero {
+      padding: 138px 0 88px;
+      position: relative;
+      perspective: 1200px;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.32);
+      color: var(--amber-light); font-size: 12px; font-weight: 700; margin-bottom: 20px;
+    }
+    h1.hero-title {
+      font-size: clamp(2.2rem, 4.6vw, 3.85rem); line-height: 1.08;
+      font-weight: 800; margin-bottom: 18px; letter-spacing: -0.02em;
+    }
+    h1.hero-title span { color: var(--amber-light); }
+    .hero-desc { color: var(--muted); font-size: 16.5px; max-width: 580px; margin-bottom: 28px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .hero-trust {
+      display: flex; flex-wrap: wrap; gap: 18px; font-size: 12.5px; color: #cbd5e1;
+    }
+    .hero-trust span { display: inline-flex; align-items: center; gap: 7px; }
+
+    /* 3D Hero Showcase Stage */
+    .stage-3d {
+      position: relative; height: 390px;
+      display: flex; align-items: center; justify-content: center;
+      transform-style: preserve-3d;
+    }
+    .float-card {
+      position: absolute;
+      background: linear-gradient(155deg, rgba(30, 41, 59, 0.88), rgba(15, 23, 42, 0.94));
+      border: 1px solid rgba(245, 158, 11, 0.28);
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: var(--shadow-3d);
+      backdrop-filter: blur(12px);
+      transform-style: preserve-3d;
+      transition: transform 0.25s ease-out;
+    }
+    .float-main {
+      width: 320px; z-index: 3;
+      animation: levitate 6s ease-in-out infinite;
+    }
+    .float-back {
+      width: 280px; height: 220px; top: 18px; right: 8px; z-index: 1;
+      opacity: 0.65; border-color: rgba(16, 185, 129, 0.28);
+      transform: translateZ(-40px) rotate(6deg);
+    }
+    .float-badge {
+      bottom: 24px; left: 6px; z-index: 4;
+      padding: 12px 16px; border-radius: 16px;
+      border-color: rgba(16, 185, 129, 0.4);
+      animation: levitate 5s ease-in-out infinite reverse;
+    }
+    @keyframes levitate {
+      0%, 100% { transform: translateY(0px) rotateX(4deg) rotateY(-6deg); }
+      50% { transform: translateY(-10px) rotateX(6deg) rotateY(-3deg); }
+    }
+
+    /* Sections */
+    section { padding: 78px 0; }
+    .section-alt { background: rgba(15, 23, 42, 0.42); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .section-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 18px; margin-bottom: 36px; }
+    .section-kicker { font-size: 11px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--amber-light); display: block; margin-bottom: 6px; }
+    h2.section-title { font-size: clamp(1.75rem, 3vw, 2.45rem); line-height: 1.15; margin-bottom: 8px; }
+    .section-sub { color: var(--muted); font-size: 14.5px; max-width: 620px; }
+
+    /* 3D Tilt Cards */
+    .tilt-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      transition: transform 0.18s ease-out, border-color 0.25s ease, box-shadow 0.25s ease;
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+    .tilt-card:hover {
+      border-color: var(--border-glow);
+      box-shadow: 0 22px 50px -12px rgba(245, 158, 11, 0.16), var(--shadow-3d);
+    }
+
+    /* Property Grid */
+    .prop-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .prop-card { overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; }
+    .prop-visual { position: relative; height: 185px; background: #0b1224; overflow: hidden; border-bottom: 1px solid var(--border); }
+    .prop-visual svg, .prop-visual img { width: 100%; height: 100%; object-fit: cover; }
+    .chip-cat {
+      position: absolute; top: 12px; left: 12px;
+      background: rgba(2, 6, 23, 0.88); border: 1px solid rgba(245, 158, 11, 0.4);
+      color: var(--amber-light); font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+    }
+    .chip-illus {
+      position: absolute; bottom: 8px; right: 10px;
+      background: rgba(2, 6, 23, 0.8); color: #cbd5e1;
+      font-size: 10px; padding: 2px 8px; border-radius: 6px;
+    }
+    .prop-del-btn { position: absolute; top: 12px; right: 12px; }
+    .prop-body { padding: 20px; }
+    .prop-meta { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px; }
+    .prop-loc { font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--amber-light); }
+    .prop-price { font-size: 17px; font-weight: 800; color: #fff; }
+    .prop-title { font-size: 17px; font-weight: 700; margin-bottom: 4px; }
+    .prop-size { font-size: 12.5px; color: var(--muted); margin-bottom: 12px; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .badge { font-size: 11px; font-weight: 600; padding: 3px 9px; border-radius: 999px; }
+    .badge-emerald { background: rgba(16, 185, 129, 0.12); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.3); }
+    .badge-amber { background: rgba(245, 158, 11, 0.12); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.3); }
+    .prop-desc { font-size: 13px; color: var(--muted); }
+    .prop-actions { padding: 0 20px 20px; display: flex; gap: 10px; }
+    .prop-actions .btn { flex: 1; border-radius: 12px; }
+
+    /* Hubs Grid */
+    .hubs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .hub-card { padding: 20px; text-align: center; cursor: pointer; }
+    .hub-icon {
+      width: 42px; height: 42px; margin: 0 auto 12px; border-radius: 12px;
+      background: rgba(245, 158, 11, 0.12); color: var(--amber-light);
+      display: grid; place-items: center;
+    }
+    .hub-card h3 { font-size: 16px; margin-bottom: 2px; }
+    .hub-card p { font-size: 12px; color: var(--muted); }
+
+    /* 3-Column Grids */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+    .info-card { padding: 26px; }
+    .info-card h3 { font-size: 18px; margin-bottom: 8px; }
+    .info-card p, .info-card li { font-size: 13.5px; color: var(--muted); }
+    .info-card ul { padding-left: 18px; margin-top: 8px; display: grid; gap: 6px; }
+
+    /* Forms */
+    .form-box { background: var(--card-solid); border: 1px solid var(--border); border-radius: 22px; padding: 28px; }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; font-size: 12px; font-weight: 700; color: #cbd5e1; margin-bottom: 6px; }
+    .field input, .field select, .field textarea {
+      width: 100%; background: #020617; border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 12px; padding: 11px 13px; font-size: 13.5px; color: #fff;
+      outline: none; transition: border-color 0.2s ease;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--amber); }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .consent-row {
+      display: flex; align-items: flex-start; gap: 10px;
+      font-size: 12px; color: var(--muted); margin: 14px 0 18px; cursor: pointer;
+    }
+    .consent-row input { width: 16px; height: 16px; margin-top: 2px; accent-color: var(--amber); flex-shrink: 0; }
+    .consent-row a { color: var(--amber-light); text-decoration: underline; }
+
+    /* Converter */
+    .conv-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 14px; }
+    .conv-out {
+      background: #020617; border: 1px solid var(--border); border-radius: 14px; padding: 14px; text-align: center;
+    }
+    .conv-out strong { display: block; font-size: 20px; color: var(--amber-light); }
+    .conv-out span { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+
+    /* Pricing Table */
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card-solid); }
+    table { width: 100%; border-collapse: collapse; min-width: 580px; }
+    th, td { text-align: left; padding: 14px 18px; border-bottom: 1px solid var(--border); font-size: 13.5px; }
+    th { background: rgba(245, 158, 11, 0.08); color: var(--amber-light); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+    tr:last-child td { border-bottom: none; }
+
+    /* Admin Panel */
+    #adminPanel { display: none; padding-top: 20px; }
+    #adminPanel.active { display: block; }
+
+    /* Modals */
+    .modal-backdrop {
+      display: none; position: fixed; inset: 0; z-index: 1000;
+      background: rgba(2, 6, 23, 0.82); backdrop-filter: blur(8px);
+      align-items: center; justify-content: center; padding: 18px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      width: 100%; max-width: 560px; max-height: 90vh; overflow-y: auto;
+      background: #0f172a; border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 22px; padding: 26px; box-shadow: var(--shadow-3d);
+      position: relative;
+    }
+    .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; gap: 12px; }
+    .modal-close {
+      width: 34px; height: 34px; border-radius: 10px; border: 1px solid var(--border);
+      background: #020617; color: #fff; cursor: pointer; font-size: 18px; line-height: 1;
+    }
+    .legal-copy h4 { color: var(--amber-light); margin: 16px 0 6px; font-size: 14px; }
+    .legal-copy p, .legal-copy li { font-size: 13px; color: #cbd5e1; margin-bottom: 8px; }
+    .legal-copy ul { padding-left: 18px; }
+
+    /* Cookie Banner */
+    #cookieBanner {
+      display: none; position: fixed; bottom: 18px; left: 18px; right: 18px; max-width: 720px; margin: 0 auto;
+      z-index: 950; background: rgba(15, 23, 42, 0.96); border: 1px solid rgba(245, 158, 11, 0.38);
+      border-radius: 18px; padding: 16px 20px; box-shadow: var(--shadow-3d);
+      align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    }
+    #cookieBanner.show { display: flex; }
+
+    /* Footer */
+    footer {
+      background: #020617; border-top: 1px solid var(--border); padding: 54px 0 28px;
+      font-size: 13px; color: var(--muted);
+    }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 30px; margin-bottom: 34px; }
+    footer h4 { color: #fff; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 12px; }
+    footer ul { list-style: none; display: grid; gap: 8px; }
+    footer a:hover { color: var(--amber-light); }
+    .footer-bottom {
+      border-top: 1px solid var(--border); padding-top: 20px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; font-size: 12px;
+    }
+
+    /* Scroll Reveal */
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      nav.desktop-nav { display: none; }
+      .mobile-toggle { display: inline-flex; }
+      .hero-grid, .grid-2 { grid-template-columns: 1fr; }
+      .stage-3d { height: 320px; }
+      .prop-grid, .grid-3 { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .prop-grid, .hubs-grid, .grid-3, .form-row, .conv-grid, .footer-grid { grid-template-columns: 1fr; }
+      .nav-actions .hide-sm { display: none; }
+      .hero { padding-top: 112px; }
+      .float-main { width: 290px; }
+      .float-back { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .float-main, .float-badge { animation: none; }
+      .reveal { opacity: 1; transform: none; }
+      .tilt-card { transform: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Niyansh Real Estates Home">
+        <div class="brand-mark" aria-hidden="true">N</div>
+        <div>
+          <span class="brand-name">NIYANSH</span>
+          <span class="brand-sub">Real Estates • Rajahmundry</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#properties">Properties</a>
+        <a href="#locations">Locations</a>
+        <a href="#about">About</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#converter">Converter</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+917013795769" class="btn btn-outline btn-sm hide-sm">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.19a2 2 0 0 1 2.11-.45c.84.29 1.71.5 2.61.62A2 2 0 0 1 22 16.92z"/></svg>
+          +91 70137 95769
+        </a>
+        <button type="button" class="btn btn-primary btn-sm" onclick="openEnquiryModal()">Enquire Now</button>
+        <button type="button" id="adminToggleBtn" class="btn btn-sm" onclick="toggleAdminAuth()">Admin</button>
+        <button type="button" class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Open Navigation Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="#properties" onclick="closeMobileMenu()">Properties</a>
+    <a href="#locations" onclick="closeMobileMenu()">Locations</a>
+    <a href="#about" onclick="closeMobileMenu()">About Us</a>
+    <a href="#pricing" onclick="closeMobileMenu()">Pricing & Charges</a>
+    <a href="#converter" onclick="closeMobileMenu()">Area Converter</a>
+    <a href="#compliance" onclick="closeMobileMenu()">Legal & DPDP</a>
+    <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+  </div>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Clear-Title Verification &amp; Legal Transparency
+          </div>
+          <h1 class="hero-title serif">
+            Verified Land &amp; Properties Across <span>Rajahmundry</span> &amp; East Godavari
+          </h1>
+          <p class="hero-desc">
+            Explore residential open plots, gated community villas, and commercial sites across 9 key growth corridors. Transparent documentation, clear pricing breakdowns, and direct buyer/seller assistance.
+          </p>
+          <div class="hero-cta">
+            <a href="#properties" class="btn btn-primary btn-square">Explore Properties</a>
+            <button type="button" class="btn btn-outline btn-square" onclick="openEnquiryModal('Buyer')">Buyer / Seller Enquiry</button>
+          </div>
+          <div class="hero-trust">
+            <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg> Independent Legal Check Advised</span>
+            <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg> Zero Hidden Brokerage Terms</span>
+            <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg> DPDP Act 2023 Compliant</span>
+          </div>
+        </div>
+
+        <div class="stage-3d" id="heroStage" aria-hidden="true">
+          <div class="float-card float-back"></div>
+          <div class="float-card float-main">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+              <span class="badge badge-amber">Featured Hub</span>
+              <span style="font-size:11px;color:#94a3b8;">East Godavari</span>
+            </div>
+            <svg viewBox="0 0 280 125" role="img" aria-label="Illustrative 3D architectural plot diagram">
+              <defs>
+                <linearGradient id="plotGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.35"/>
+                  <stop offset="100%" stop-color="#10b981" stop-opacity="0.18"/>
+                </linearGradient>
+              </defs>
+              <rect width="280" height="125" rx="12" fill="#020617"/>
+              <path d="M25 92 L140 42 L255 92 L140 118 Z" fill="url(#plotGrad)" stroke="#f59e0b" stroke-width="1.5"/>
+              <path d="M82 67 L140 92 L198 67" fill="none" stroke="#fbbf24" stroke-width="1" stroke-dasharray="4 3"/>
+              <rect x="112" y="22" width="56" height="44" rx="4" fill="#1e293b" stroke="#fbbf24" stroke-width="1.2"/>
+              <rect x="122" y="34" width="12" height="12" fill="#f59e0b" opacity="0.7"/>
+              <rect x="146" y="34" width="12" height="12" fill="#f59e0b" opacity="0.7"/>
+              <text x="140" y="108" text-anchor="middle" font-size="10" fill="#cbd5e1" font-family="system-ui">Illustrative Architectural Layout</text>
+            </svg>
+            <h3 style="margin-top:12px;font-size:17px;">Diwancheruvu • Rajanagaram</h3>
+            <p style="font-size:12.5px;color:#94a3b8;">Residential Plots, Villas &amp; NH-16 Commercial Sites</p>
+          </div>
+          <div class="float-card float-badge">
+            <div style="font-size:11px;color:#6ee7b7;font-weight:700;">9 ACTIVE CORRIDORS</div>
+            <div style="font-size:13px;font-weight:700;">Rajahmundry to Kakinada</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admin Panel (Hidden until unlocked) -->
+    <section id="adminPanel">
+      <div class="container">
+        <div class="form-box" style="border-color:rgba(245,158,11,0.55);">
+          <div class="section-head" style="margin-bottom:20px;">
+            <div>
+              <span class="section-kicker">Admin Mode Active</span>
+              <h2 class="section-title serif" style="font-size:24px;">Publish New Property Listing</h2>
+            </div>
+            <span class="badge badge-amber">Saved locally in browser</span>
+          </div>
+          <form id="propertyForm" onsubmit="addProperty(event)">
+            <div class="form-row">
+              <div class="field">
+                <label for="propTitle">Property Title *</label>
+                <input id="propTitle" type="text" required placeholder="e.g., 200 Sq. Yds East-Facing Plot" />
+              </div>
+              <div class="field">
+                <label for="propCategory">Category *</label>
+                <select id="propCategory">
+                  <option value="Open Plot">Open Plot</option>
+                  <option value="Gated Community Villa">Gated Community Villa</option>
+                  <option value="Apartment">Apartment</option>
+                  <option value="Commercial / Industrial">Commercial / Industrial</option>
+                </select>
+              </div>
+            </div>
+            <div class="grid-3" style="gap:12px;">
+              <div class="field">
+                <label for="propLocality">Locality *</label>
+                <select id="propLocality">
+                  <option value="Diwancheruvu">Diwancheruvu</option>
+                  <option value="Rajahmundry City">Rajahmundry City</option>
+                  <option value="Morampudi">Morampudi</option>
+                  <option value="Bommuru">Bommuru</option>
+                  <option value="Rajanagaram">Rajanagaram</option>
+                  <option value="Kovvur">Kovvur</option>
+                  <option value="Kakinada">Kakinada</option>
+                  <option value="Samalkota">Samalkota</option>
+                  <option value="Peddapuram">Peddapuram</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="propPrice">Price (₹) *</label>
+                <input id="propPrice" type="text" required placeholder="e.g., ₹42 Lakhs" />
+              </div>
+              <div class="field">
+                <label for="propSize">Area &amp; Facing *</label>
+                <input id="propSize" type="text" required placeholder="e.g., 200 Sq. Yds • East" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="propDesc">Highlights &amp; Landmark</label>
+              <textarea id="propDesc" rows="2" placeholder="Road width, proximity to highway, registration readiness..."></textarea>
+            </div>
+            <div class="field">
+              <label for="propImage">Optional Property Photo (stored locally)</label>
+              <input id="propImage" type="file" accept="image/*" />
+            </div>
+            <label class="consent-row">
+              <input type="checkbox" id="adminConsent" required />
+              <span>I confirm I own the rights or have permission to publish this listing and photo, and comply with the <a href="javascript:void(0)" onclick="openLegalModal('terms')">Terms &amp; Conditions</a>.</span>
+            </label>
+            <button type="submit" class="btn btn-primary btn-square" style="width:100%;">Publish Property Listing</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section id="properties" class="section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Verified Inventory</span>
+            <h2 class="section-title serif">Featured Properties</h2>
+            <p class="section-sub">Filter active listings across East Godavari. Visuals shown on default cards are illustrative vector graphics owned by Niyansh Real Estates.</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;">
+            <label for="filterLocality" style="font-size:12.5px;color:var(--muted);font-weight:700;">Hub:</label>
+            <select id="filterLocality" onchange="renderProperties()" style="background:#0f172a;border:1px solid var(--border);border-radius:12px;padding:10px 14px;font-size:13px;">
+              <option value="All">All Locations (9 Hubs)</option>
+              <option value="Diwancheruvu">Diwancheruvu</option>
+              <option value="Rajahmundry City">Rajahmundry City</option>
+              <option value="Morampudi">Morampudi</option>
+              <option value="Bommuru">Bommuru</option>
+              <option value="Rajanagaram">Rajanagaram</option>
+              <option value="Kovvur">Kovvur</option>
+              <option value="Kakinada">Kakinada</option>
+              <option value="Samalkota">Samalkota</option>
+              <option value="Peddapuram">Peddapuram</option>
+            </select>
+          </div>
+        </div>
+        <div id="propertyGrid" class="prop-grid"></div>
+      </div>
+    </section>
+
+    <!-- Key Operating Hubs -->
+    <section id="locations">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Operating Corridors</span>
+            <h2 class="section-title serif">9 Strategic Hubs in East Godavari</h2>
+            <p class="section-sub">Select any corridor to filter matching plots, villas, or commercial sites.</p>
+          </div>
+        </div>
+        <div class="hubs-grid" id="hubsGrid"></div>
+      </div>
+    </section>
+
+    <!-- About & Services -->
+    <section id="about" class="section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">About Niyansh Real Estates</span>
+            <h2 class="section-title serif">Practical Real Estate Guidance, No Hype</h2>
+            <p class="section-sub">Based in Diwancheruvu, Rajahmundry, we connect property buyers and sellers across East Godavari with straightforward documentation checks and fair market pricing.</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="tilt-card info-card reveal">
+            <h3>Document Verification Support</h3>
+            <p>We assist in reviewing link documents, Encumbrance Certificate (EC), layout approval status, and survey boundaries before negotiations move forward. Buyers are also advised to obtain independent legal verification.</p>
+          </div>
+          <div class="tilt-card info-card reveal">
+            <h3>Direct Buyer &amp; Seller Coordination</h3>
+            <p>Structured requirement capture helps buyers discover suitable plots and enables sellers to reach verified prospects in Rajahmundry and East Godavari without unnecessary delays.</p>
+          </div>
+          <div class="tilt-card info-card reveal">
+            <h3>Registration Assistance</h3>
+            <p>Step-by-step coordination for sale agreement drafting, sub-registrar slot booking, deed preparation, and handover formalities in line with Andhra Pradesh registration rules.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparent Pricing & No Hidden Charges -->
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Transparent Pricing</span>
+            <h2 class="section-title serif">Clear Costs &amp; Zero Hidden Charges</h2>
+            <p class="section-sub">Actual government charges depend on property value, location, and current Andhra Pradesh statutory rates at the time of registration.</p>
+          </div>
+        </div>
+        <div class="table-wrap reveal">
+          <table>
+            <thead>
+              <tr>
+                <th>Cost Component</th>
+                <th>Typical Basis</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Property Sale Price</strong></td>
+                <td>Negotiated directly</td>
+                <td>Agreed between buyer and seller per Sq. Yd / Sq. Ft / total value.</td>
+              </tr>
+              <tr>
+                <td><strong>Stamp Duty &amp; Registration Fee</strong></td>
+                <td>As per AP Govt. rates</td>
+                <td>Payable directly to the Government of Andhra Pradesh (Sub-Registrar Office).</td>
+              </tr>
+              <tr>
+                <td><strong>Legal &amp; Documentation</strong></td>
+                <td>Actuals / mutually agreed</td>
+                <td>Deed drafting, EC extraction, and optional independent advocate opinion.</td>
+              </tr>
+              <tr>
+                <td><strong>Facilitation / Brokerage</strong></td>
+                <td>Disclosed upfront in writing</td>
+                <td>Applicable only if agreed before deal closure; zero surprise deductions.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Area Converter -->
+    <section id="converter" class="section-alt">
+      <div class="container">
+        <div class="form-box reveal">
+          <span class="section-kicker">Quick Utility</span>
+          <h2 class="section-title serif" style="font-size:26px;margin-bottom:6px;">Land Area Converter</h2>
+          <p class="section-sub" style="margin-bottom:18px;">Convert common Andhra Pradesh land units instantly (1 Cent ≈ 48.4 Sq. Yds, 1 Acre = 100 Cents = 4,840 Sq. Yds).</p>
+          <div class="form-row">
+            <div class="field">
+              <label for="convVal">Enter Value</label>
+              <input id="convVal" type="number" min="0" step="any" value="200" oninput="convertArea()" />
+            </div>
+            <div class="field">
+              <label for="convUnit">Input Unit</label>
+              <select id="convUnit" onchange="convertArea()">
+                <option value="sqyds">Square Yards (Sq. Yds)</option>
+                <option value="cents">Cents</option>
+                <option value="acres">Acres</option>
+                <option value="sqft">Square Feet (Sq. Ft)</option>
+              </select>
+            </div>
+          </div>
+          <div class="conv-grid">
+            <div class="conv-out"><strong id="outSqYds">200.00</strong><span>Sq. Yds</span></div>
+            <div class="conv-out"><strong id="outCents">4.13</strong><span>Cents</span></div>
+            <div class="conv-out"><strong id="outAcres">0.0413</strong><span>Acres</span></div>
+            <div class="conv-out"><strong id="outSqFt">1800.00</strong><span>Sq. Ft</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Legal, DPDP & Grievance Summary -->
+    <section id="compliance">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Compliance &amp; Consumer Protection</span>
+            <h2 class="section-title serif">Indian Legal Notices &amp; DPDP Act 2023</h2>
+            <p class="section-sub">Key disclosures covering privacy, analytics, image rights, real estate compliance, and grievance redressal.</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="info-card tilt-card reveal">
+            <h3>DPDP Act &amp; Minimal Data</h3>
+            <p>We collect only essential contact and requirement details needed to respond to your enquiry. Every form requires explicit consent. We do not use invasive third-party ad trackers or external analytics scripts.</p>
+            <p style="margin-top:10px;"><a href="javascript:void(0)" onclick="openLegalModal('privacy')" style="color:var(--amber-light);font-weight:700;">Read Privacy Policy &rarr;</a></p>
+          </div>
+          <div class="info-card tilt-card reveal">
+            <h3>AP RERA &amp; Due Diligence</h3>
+            <p>Project eligibility under the Real Estate (Regulation and Development) Act, 2016 (AP RERA), Transfer of Property Act, 1882, and Registration Act, 1908 depends on the specific property. Buyers should independently verify approvals before paying advances.</p>
+            <p style="margin-top:10px;"><a href="javascript:void(0)" onclick="openLegalModal('terms')" style="color:var(--amber-light);font-weight:700;">Read Terms &amp; Conditions &rarr;</a></p>
+          </div>
+          <div class="info-card tilt-card reveal">
+            <h3>Grievance Officer</h3>
+            <p><strong>Designation:</strong> Grievance Officer, Niyansh Real Estates<br/>
+               <strong>Email:</strong> sales@niyanshrealestates.co.in<br/>
+               <strong>Phone:</strong> +91 70137 95769<br/>
+               <strong>Response:</strong> Acknowledgement within 48 hours; resolution typically within 30 days.</p>
+            <p style="margin-top:10px;"><a href="javascript:void(0)" onclick="openLegalModal('grievance')" style="color:var(--amber-light);font-weight:700;">Full Grievance Policy &rarr;</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Dynamic Buyer/Seller Form -->
+    <section id="contact" class="section-alt">
+      <div class="container grid-2">
+        <div>
+          <span class="section-kicker">Get In Touch</span>
+          <h2 class="section-title serif">Visit Our Office or Send an Enquiry</h2>
+          <p class="section-sub" style="margin-bottom:24px;">Call directly or submit your Buyer / Seller requirement to connect with us via WhatsApp.</p>
+          <div style="display:grid;gap:18px;font-size:14px;">
+            <div>
+              <strong style="color:var(--amber-light);display:block;font-size:12px;text-transform:uppercase;">Office</strong>
+              Madhuranagar, Diwancheruvu, Rajanagaram, Rajahmundry, East Godavari – 533296, Andhra Pradesh, India
+            </div>
+            <div>
+              <strong style="color:var(--amber-light);display:block;font-size:12px;text-transform:uppercase;">Phone Numbers</strong>
+              <a href="tel:+917013795769">+91 70137 95769</a> / <a href="tel:+919640928762">+91 96409 28762</a>
+            </div>
+            <div>
+              <strong style="color:var(--amber-light);display:block;font-size:12px;text-transform:uppercase;">Business Email</strong>
+              <a href="mailto:sales@niyanshrealestates.co.in">sales@niyanshrealestates.co.in</a>
+            </div>
+            <div>
+              <strong style="color:var(--amber-light);display:block;font-size:12px;text-transform:uppercase;">Business Hours</strong>
+              All 7 Days: 10:00 AM – 8:00 PM
+            </div>
+          </div>
+        </div>
+
+        <div class="form-box">
+          <h3 style="font-size:20px;margin-bottom:4px;">Buyer / Seller Enquiry</h3>
+          <p style="font-size:12.5px;color:var(--muted);margin-bottom:16px;">Choose your role below so we collect only the relevant details.</p>
+          <form onsubmit="submitLeadForm(event, 'contact')">
+            <div class="field">
+              <label for="contactRole">I am a *</label>
+              <select id="contactRole" onchange="toggleRoleFields('contact')">
+                <option value="Buyer">Buyer (Looking to Buy Property)</option>
+                <option value="Seller">Seller (Looking to Sell Property)</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="contactName">Full Name *</label>
+                <input id="contactName" type="text" required placeholder="Your Name" />
+              </div>
+              <div class="field">
+                <label for="contactPhone">Mobile Number *</label>
+                <input id="contactPhone" type="tel" required pattern="[0-9+\s-]{10,15}" placeholder="e.g., 9876543210" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="contactType">Property Type *</label>
+                <select id="contactType">
+                  <option value="Open Plot">Open Plot</option>
+                  <option value="Gated Community Villa">Gated Community Villa</option>
+                  <option value="Apartment">Apartment</option>
+                  <option value="Commercial / Industrial">Commercial / Industrial</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="contactLocality">Locality *</label>
+                <select id="contactLocality">
+                  <option value="Diwancheruvu">Diwancheruvu</option>
+                  <option value="Kolamuru">Kolamuru</option>
+                  <option value="Konthamuru">Konthamuru</option>
+                  <option value="Gadala">Gadala</option>
+                  <option value="Palacharla">Palacharla</option>
+                  <option value="Srirampuram">Srirampuram</option>
+                  <option value="Rajahmundry City">Rajahmundry City</option>
+                  <option value="Morampudi">Morampudi</option>
+                  <option value="Bommuru">Bommuru</option>
+                  <option value="Rajanagaram">Rajanagaram</option>
+                  <option value="Kovvur">Kovvur</option>
+                  <option value="Kakinada">Kakinada</option>
+                  <option value="Samalkota">Samalkota</option>
+                  <option value="Peddapuram">Peddapuram</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Dynamic Buyer Fields -->
+            <div id="contactBuyerFields" class="form-row">
+              <div class="field">
+                <label for="contactBudget">Approximate Budget</label>
+                <input id="contactBudget" type="text" placeholder="e.g., ₹30 Lakhs – ₹60 Lakhs" />
+              </div>
+              <div class="field">
+                <label for="contactPrefSize">Preferred Area Size</label>
+                <input id="contactPrefSize" type="text" placeholder="e.g., 200 Sq. Yds" />
+              </div>
+            </div>
+
+            <!-- Dynamic Seller Fields -->
+            <div id="contactSellerFields" style="display:none;">
+              <div class="form-row">
+                <div class="field">
+                  <label for="contactExpPrice">Expected Price</label>
+                  <input id="contactExpPrice" type="text" placeholder="e.g., ₹45 Lakhs" />
+                </div>
+                <div class="field">
+                  <label for="contactAreaFacing">Area Size &amp; Facing</label>
+                  <input id="contactAreaFacing" type="text" placeholder="e.g., 220 Sq. Yds • East" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="contactTitleStatus">Title &amp; Approval Status</label>
+                <select id="contactTitleStatus">
+                  <option value="Clear Title & Approved Layout">Clear Title &amp; Approved Layout</option>
+                  <option value="Clear Title (Approval Pending)">Clear Title (Approval Pending)</option>
+                  <option value="Need Assistance Checking Documents">Need Assistance Checking Documents</option>
+                </select>
+              </div>
+            </div>
+
+            <label class="consent-row">
+              <input type="checkbox" id="contactConsent" required />
+              <span>I consent to Niyansh Real Estates processing these details solely to respond to my enquiry, in accordance with the <a href="javascript:void(0)" onclick="openLegalModal('privacy')">Privacy Policy</a> (DPDP Act, 2023).</span>
+            </label>
+            <button type="submit" class="btn btn-primary btn-square" style="width:100%;">Send Enquiry via WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom:12px;">
+            <div class="brand-mark" style="width:36px;height:36px;font-size:18px;">N</div>
+            <div>
+              <span class="brand-name" style="font-size:16px;">NIYANSH</span>
+              <span class="brand-sub">Real Estates</span>
+            </div>
+          </div>
+          <p>Madhuranagar, Diwancheruvu, Rajanagaram, Rajahmundry, East Godavari – 533296, Andhra Pradesh, India.</p>
+          <p style="margin-top:8px;">Website: www.niyanshrealestates.co.in</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#properties">Featured Properties</a></li>
+            <li><a href="#locations">Operating Hubs</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#pricing">Pricing &amp; Charges</a></li>
+            <li><a href="#converter">Area Converter</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal Policies</h4>
+          <ul>
+            <li><a href="javascript:void(0)" onclick="openLegalModal('privacy')">Privacy Policy (DPDP)</a></li>
+            <li><a href="javascript:void(0)" onclick="openLegalModal('terms')">Terms &amp; Conditions</a></li>
+            <li><a href="javascript:void(0)" onclick="openLegalModal('refund')">Refund &amp; Cancellation</a></li>
+            <li><a href="javascript:void(0)" onclick="openLegalModal('grievance')">Grievance Officer</a></li>
+            <li><a href="javascript:void(0)" onclick="openLegalModal('analytics')">Analytics &amp; Rights</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact &amp; Hours</h4>
+          <ul>
+            <li>Phone: <a href="tel:+917013795769">+91 70137 95769</a></li>
+            <li>Alt: <a href="tel:+919640928762">+91 96409 28762</a></li>
+            <li>Email: <a href="mailto:sales@niyanshrealestates.co.in">sales@niyanshrealestates.co.in</a></li>
+            <li>Hours: All 7 Days, 10 AM – 8 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Niyansh Real Estates. All Rights Reserved. Unauthorized reproduction or distribution of this website's code, content, or graphics is prohibited.</p>
+        <p><a href="javascript:void(0)" onclick="showCookieBanner()">Cookie Preferences</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Buyer / Seller Enquiry Modal -->
+  <div id="enquiryModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="enquiryModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h3 id="enquiryModalTitle" class="serif" style="font-size:21px;">Property Enquiry</h3>
+          <p id="enquirySubtitle" style="font-size:12px;color:var(--muted);">Select Buyer or Seller to tailor your enquiry.</p>
+        </div>
+        <button type="button" class="modal-close" onclick="closeModal('enquiryModal')" aria-label="Close Enquiry Dialog">&times;</button>
+      </div>
+
+      <form onsubmit="submitLeadForm(event, 'modal')">
+        <input type="hidden" id="modalPropertyRef" value="" />
+        <div class="field">
+          <label for="modalRole">I am a *</label>
+          <select id="modalRole" onchange="toggleRoleFields('modal')">
+            <option value="Buyer">Buyer (Looking to Buy Property)</option>
+            <option value="Seller">Seller (Looking to Sell Property)</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="modalName">Full Name *</label>
+            <input id="modalName" type="text" required placeholder="Your Name" />
+          </div>
+          <div class="field">
+            <label for="modalPhone">Mobile Number *</label>
+            <input id="modalPhone" type="tel" required pattern="[0-9+\s-]{10,15}" placeholder="e.g., 9876543210" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="modalType">Property Type *</label>
+            <select id="modalType">
+              <option value="Open Plot">Open Plot</option>
+              <option value="Gated Community Villa">Gated Community Villa</option>
+              <option value="Apartment">Apartment</option>
+              <option value="Commercial / Industrial">Commercial / Industrial</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="modalLocality">Locality *</label>
+            <select id="modalLocality">
+              <option value="Diwancheruvu">Diwancheruvu</option>
+              <option value="Rajahmundry City">Rajahmundry City</option>
+              <option value="Morampudi">Morampudi</option>
+              <option value="Bommuru">Bommuru</option>
+              <option value="Rajanagaram">Rajanagaram</option>
+              <option value="Kovvur">Kovvur</option>
+              <option value="Kakinada">Kakinada</option>
+              <option value="Samalkota">Samalkota</option>
+              <option value="Peddapuram">Peddapuram</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="modalBuyerFields" class="form-row">
+          <div class="field">
+            <label for="modalBudget">Approximate Budget</label>
+            <input id="modalBudget" type="text" placeholder="e.g., ₹30 Lakhs – ₹60 Lakhs" />
+          </div>
+          <div class="field">
+            <label for="modalPrefSize">Preferred Area Size</label>
+            <input id="modalPrefSize" type="text" placeholder="e.g., 200 Sq. Yds" />
+          </div>
+        </div>
+
+        <div id="modalSellerFields" style="display:none;">
+          <div class="form-row">
+            <div class="field">
+              <label for="modalExpPrice">Expected Price</label>
+              <input id="modalExpPrice" type="text" placeholder="e.g., ₹45 Lakhs" />
+            </div>
+            <div class="field">
+              <label for="modalAreaFacing">Area Size &amp; Facing</label>
+              <input id="modalAreaFacing" type="text" placeholder="e.g., 220 Sq. Yds • East" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="modalTitleStatus">Title &amp; Approval Status</label>
+            <select id="modalTitleStatus">
+              <option value="Clear Title & Approved Layout">Clear Title &amp; Approved Layout</option>
+              <option value="Clear Title (Approval Pending)">Clear Title (Approval Pending)</option>
+              <option value="Need Assistance Checking Documents">Need Assistance Checking Documents</option>
+            </select>
+          </div>
+        </div>
+
+        <label class="consent-row">
+          <input type="checkbox" id="modalConsent" required />
+          <span>I agree to share these details with Niyansh Real Estates for my property enquiry under the <a href="javascript:void(0)" onclick="openLegalModal('privacy')">Privacy Policy</a> (DPDP Act, 2023).</span>
+        </label>
+        <button type="submit" class="btn btn-primary btn-square" style="width:100%;">Continue to WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin Login Modal -->
+  <div id="loginModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <div class="modal-card" style="max-width:380px;">
+      <div class="modal-head">
+        <h3 id="loginTitle" class="serif" style="font-size:20px;">Admin Portal Access</h3>
+        <button type="button" class="modal-close" onclick="closeModal('loginModal')" aria-label="Close Admin Login">&times;</button>
+      </div>
+      <p style="font-size:12.5px;color:var(--muted);margin-bottom:14px;">Enter your administrator PIN to add or remove property listings.</p>
+      <div class="field">
+        <label for="adminPinInput">Administrator PIN</label>
+        <input id="adminPinInput" type="password" placeholder="Enter PIN" onkeydown="if(event.key==='Enter') verifyAdmin()" />
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:10px;">
+        <button type="button" class="btn btn-outline btn-sm" onclick="closeModal('loginModal')">Cancel</button>
+        <button type="button" class="btn btn-primary btn-sm" onclick="verifyAdmin()">Unlock</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Policy Modal -->
+  <div id="legalModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+    <div class="modal-card" style="max-width:680px;">
+      <div class="modal-head">
+        <h3 id="legalModalTitle" class="serif" style="font-size:22px;">Policy</h3>
+        <button type="button" class="modal-close" onclick="closeModal('legalModal')" aria-label="Close Legal Policy">&times;</button>
+      </div>
+      <div id="legalModalBody" class="legal-copy"></div>
+    </div>
+  </div>
+
+  <!-- Cookie Consent Banner -->
+  <div id="cookieBanner" role="region" aria-label="Cookie Consent">
+    <p style="font-size:12.5px;color:#e2e8f0;flex:1;min-width:220px;">
+      We use essential browser storage only to save your cookie preference and local property listings. No invasive third-party tracking cookies are loaded.
+    </p>
+    <div style="display:flex;gap:8px;">
+      <button type="button" class="btn btn-outline btn-sm" onclick="setCookieConsent('essential')">Essential Only</button>
+      <button type="button" class="btn btn-primary btn-sm" onclick="setCookieConsent('accepted')">Accept</button>
+    </div>
+  </div>
+
+  <script>
+    const ADMIN_PIN = "9493674434";
+    const WHATSAPP_NUMBER = "917013795769";
+    let isAdmin = false;
+
+    const hubs = [
+      { name: "Diwancheruvu", tag: "Prime Residential" },
+      { name: "Konthamuru",tag: "Open Plots" },
+      { name: "Rajahmundry",tag: "Open Plots" },
+      { name: "Rajanagaram", tag: "Growth Corridor" },
+      { name: "Rajahmundry City", tag: "Urban Properties" },
+      { name: "Morampudi", tag: "Commercial Hub" },
+      { name: "Bommuru", tag: "Villa Projects" },
+      { name: "Kovvur", tag: "Strategic Plots" },
+      { name: "Kakinada", tag: "Coastal & Port City" },
+      { name: "Samalkota", tag: "Transit Corridor" },
+      { name: "Peddapuram", tag: "Developing Zone" }
+    ];
+
+    function makePlotSvg(label, accent) {
+      const svg = `
+        <svg viewBox="0 0 400 220" role="img" aria-label="${label} illustrative architectural graphic" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="bg_${accent.slice(1)}" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0f172a"/>
+              <stop offset="100%" stop-color="#020617"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="220" fill="url(#bg_${accent.slice(1)})"/>
+          <path d="M50 155 L200 72 L350 155 L200 202 Z" fill="${accent}" fill-opacity="0.14" stroke="${accent}" stroke-width="1.6"/>
+          <rect x="148" y="48" width="104" height="72" rx="6" fill="#1e293b" stroke="${accent}" stroke-width="1.3"/>
+          <rect x="166" y="64" width="20" height="18" rx="2" fill="${accent}" fill-opacity="0.55"/>
+          <rect x="214" y="64" width="20" height="18" rx="2" fill="${accent}" fill-opacity="0.55"/>
+          <rect x="190" y="90" width="20" height="30" rx="2" fill="#0f172a" stroke="${accent}" stroke-width="1"/>
+          <text x="200" y="182" text-anchor="middle" font-family="system-ui" font-size="11" fill="#cbd5e1">${label}</text>
+        </svg>`;
+      return svg;
+    }
+
+    const defaultProperties = [
+      {
+        id: 1,
+        title: "220 Sq. Yds Clear-Title Open Plot",
+        category: "Open Plot",
+        locality: "Diwancheruvu",
+        price: "₹44 Lakhs",
+        size: "220 Sq. Yds • East Facing",
+        desc: "Developing layout near Madhuranagar with blacktop road access and documentation support.",
+        svgAccent: "#f59e0b"
+      },
+      {
+        id: 2,
+        title: "3 BHK Gated Community Villa",
+        category: "Gated Community Villa",
+        locality: "Morampudi",
+        price: "₹1.15 Crores",
+        size: "2,100 Sq. Ft • North Facing",
+        desc: "Duplex residential villa with gated access and connectivity to Morampudi Junction.",
+        svgAccent: "#10b981"
+      },
+      {
+        id: 3,
+        title: "500 Sq. Yds Commercial Highway Plot",
+        category: "Commercial / Industrial",
+        locality: "Rajanagaram",
+        price: "₹95 Lakhs",
+        size: "500 Sq. Yds • North-East Corner",
+        desc: "NH-16 service road facing commercial bit suitable for storage, showroom, or long-term holding.",
+        svgAccent: "#38bdf8"
+      }
+    ];
+
+    let properties = [];
+    try {
+      properties = JSON.parse(localStorage.getItem("niyansh_properties_v3")) || defaultProperties;
+    } catch {
+      properties = defaultProperties;
+    }
+
+    function renderHubs() {
+      const grid = document.getElementById("hubsGrid");
+      grid.innerHTML = hubs.map(h => `
+        <div class="tilt-card hub-card" onclick="filterByHub('${h.name}')" role="button" tabindex="0" onkeydown="if(event.key==='Enter') filterByHub('${h.name}')">
+          <div class="hub-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>${h.name}</h3>
+          <p>${h.tag}</p>
+        </div>
+      `).join("");
+    }
+
+    function filterByHub(name) {
+      document.getElementById("filterLocality").value = name;
+      renderProperties();
+      document.getElementById("properties").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function renderProperties() {
+      const grid = document.getElementById("propertyGrid");
+      const filter = document.getElementById("filterLocality").value;
+      const filtered = filter === "All" ? properties : properties.filter(p => p.locality === filter);
+
+      if (!filtered.length) {
+        grid.innerHTML = `
+          <div class="form-box" style="grid-column:1/-1;text-align:center;">
+            <p style="color:var(--muted);">No properties currently listed in <strong style="color:var(--amber-light);">${filter}</strong>. Submit an enquiry for off-market options.</p>
+          </div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(prop => {
+        const visual = prop.image
+          ? `<img src="${prop.image}" alt="${prop.title} in ${prop.locality}" />`
+          : makePlotSvg(prop.locality + " • " + prop.category, prop.svgAccent || "#f59e0b");
+
+        return `
+          <article class="tilt-card prop-card">
+            <div>
+              <div class="prop-visual">
+                ${visual}
+                <span class="chip-cat">${prop.category}</span>
+                ${!prop.image ? `<span class="chip-illus">Illustrative visual</span>` : ""}
+                ${isAdmin ? `<button type="button" class="btn btn-danger btn-sm prop-del-btn" onclick="deleteProperty(${prop.id})">Delete</button>` : ""}
+              </div>
+              <div class="prop-body">
+                <div class="prop-meta">
+                  <span class="prop-loc">${prop.locality}</span>
+                  <span class="prop-price">${prop.price}</span>
+                </div>
+                <h3 class="prop-title serif">${prop.title}</h3>
+                <p class="prop-size">${prop.size}</p>
+                <div class="badge-row">
+                  <span class="badge badge-emerald">Legal Check Support</span>
+                  <span class="badge badge-amber">Direct Enquiry</span>
+                </div>
+                <p class="prop-desc">${prop.desc || ""}</p>
+              </div>
+            </div>
+            <div class="prop-actions">
+              <a href="tel:+917013795769" class="btn btn-outline btn-sm">Call Now</a>
+              <button type="button" class="btn btn-primary btn-sm" onclick="openEnquiryForProperty(${prop.id})">Enquire</button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      bindTiltCards();
+    }
+
+    function openEnquiryModal(defaultRole, prop) {
+      document.getElementById("modalRole").value = defaultRole || "Buyer";
+      toggleRoleFields("modal");
+      if (prop) {
+        document.getElementById("modalPropertyRef").value = `${prop.title} (${prop.locality}, ${prop.price})`;
+        document.getElementById("enquirySubtitle").textContent = `Listing: ${prop.title} • ${prop.locality}`;
+        document.getElementById("modalLocality").value = prop.locality;
+        document.getElementById("modalType").value = prop.category;
+      } else {
+        document.getElementById("modalPropertyRef").value = "";
+        document.getElementById("enquirySubtitle").textContent = "Select Buyer or Seller to tailor your enquiry.";
+      }
+      document.getElementById("enquiryModal").classList.add("open");
+    }
+
+    function openEnquiryForProperty(id) {
+      const prop = properties.find(p => p.id === id);
+      openEnquiryModal("Buyer", prop);
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove("open");
+    }
+
+    function toggleRoleFields(prefix) {
+      const role = document.getElementById(prefix + "Role").value;
+      const buyer = document.getElementById(prefix + "BuyerFields");
+      const seller = document.getElementById(prefix + "SellerFields");
+      if (role === "Seller") {
+        buyer.style.display = "none";
+        seller.style.display = "block";
+      } else {
+        buyer.style.display = "grid";
+        seller.style.display = "none";
+      }
+    }
+
+    function submitLeadForm(e, prefix) {
+      e.preventDefault();
+      const role = document.getElementById(prefix + "Role").value;
+      const name = document.getElementById(prefix + "Name").value.trim();
+      const phone = document.getElementById(prefix + "Phone").value.trim();
+      const type = document.getElementById(prefix + "Type").value;
+      const locality = document.getElementById(prefix + "Locality").value;
+      const propRef = prefix === "modal" ? document.getElementById("modalPropertyRef").value : "";
+
+      let msg = `Hello Niyansh Real Estates,\nRole: ${role}\nName: ${name}\nMobile: ${phone}\nProperty Type: ${type}\nLocality: ${locality}`;
+      if (propRef) msg += `\nListing Ref: ${propRef}`;
+
+      if (role === "Buyer") {
+        const budget = document.getElementById(prefix + "Budget").value.trim();
+        const size = document.getElementById(prefix + "PrefSize").value.trim();
+        if (budget) msg += `\nBudget: ${budget}`;
+        if (size) msg += `\nPreferred Size: ${size}`;
+      } else {
+        const price = document.getElementById(prefix + "ExpPrice").value.trim();
+        const area = document.getElementById(prefix + "AreaFacing").value.trim();
+        const status = document.getElementById(prefix + "TitleStatus").value;
+        if (price) msg += `\nExpected Price: ${price}`;
+        if (area) msg += `\nArea & Facing: ${area}`;
+        msg += `\nDocument Status: ${status}`;
+      }
+      msg += `\nDPDP Consent: Confirmed`;
+
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+      if (prefix === "modal") closeModal("enquiryModal");
+      e.target.reset();
+      toggleRoleFields(prefix);
+    }
+
+    // Admin
+    function toggleAdminAuth() {
+      const btn = document.getElementById("adminToggleBtn");
+      if (isAdmin) {
+        isAdmin = false;
+        document.getElementById("adminPanel").classList.remove("active");
+        btn.textContent = "Admin";
+        renderProperties();
+      } else {
+        document.getElementById("loginModal").classList.add("open");
+        document.getElementById("adminPinInput").focus();
+      }
+    }
+
+    function verifyAdmin() {
+      const pin = document.getElementById("adminPinInput").value;
+      if (pin === ADMIN_PIN) {
+        isAdmin = true;
+        closeModal("loginModal");
+        document.getElementById("adminPinInput").value = "";
+        document.getElementById("adminPanel").classList.add("active");
+        document.getElementById("adminToggleBtn").textContent = "Logout";
+        document.getElementById("adminPanel").scrollIntoView({ behavior: "smooth" });
+        renderProperties();
+      } 
+    }
+
+    function addProperty(e) {
+      e.preventDefault();
+      const file = document.getElementById("propImage").files[0];
+      const save = (imgData) => {
+        const item = {
+          id: Date.now(),
+          title: document.getElementById("propTitle").value.trim(),
+          category: document.getElementById("propCategory").value,
+          locality: document.getElementById("propLocality").value,
+          price: document.getElementById("propPrice").value.trim(),
+          size: document.getElementById("propSize").value.trim(),
+          desc: document.getElementById("propDesc").value.trim(),
+          image: imgData || null,
+          svgAccent: "#f59e0b"
+        };
+        properties.unshift(item);
+        try { localStorage.setItem("niyansh_properties_v3", JSON.stringify(properties)); } catch {}
+        document.getElementById("propertyForm").reset();
+        renderProperties();
+        document.getElementById("properties").scrollIntoView({ behavior: "smooth" });
+      };
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = ev => save(ev.target.result);
+        reader.readAsDataURL(file);
+      } else {
+        save(null);
+      }
+    }
+
+    function deleteProperty(id) {
+      if (confirm("Remove this listing?")) {
+        properties = properties.filter(p => p.id !== id);
+        try { localStorage.setItem("niyansh_properties_v3", JSON.stringify(properties)); } catch {}
+        renderProperties();
+      }
+    }
+
+    // Area Converter
+    function convertArea() {
+      const val = parseFloat(document.getElementById("convVal").value) || 0;
+      const unit = document.getElementById("convUnit").value;
+      let sqyds = 0;
+      if (unit === "sqyds") sqyds = val;
+      else if (unit === "cents") sqyds = val * 48.4;
+      else if (unit === "acres") sqyds = val * 4840;
+      else if (unit === "sqft") sqyds = val / 9;
+
+      document.getElementById("outSqYds").textContent = sqyds.toFixed(2);
+      document.getElementById("outCents").textContent = (sqyds / 48.4).toFixed(2);
+      document.getElementById("outAcres").textContent = (sqyds / 4840).toFixed(4);
+      document.getElementById("outSqFt").textContent = (sqyds * 9).toFixed(2);
+    }
+
+    // Legal Modals
+    const legalContent = {
+      privacy: {
+        title: "Privacy Policy (DPDP Act, 2023)",
+        html: `
+          <p><strong>Effective Date:</strong> December 2026</p>
+          <h4>1. Data Fiduciaries &amp; Scope</h4>
+          <p>Niyansh Real Estates (Diwancheruvu, Rajahmundry, Andhra Pradesh) collects only the minimum personal data you voluntarily submit through enquiry forms (name, phone number, and property requirements).</p>
+          <h4>2. Purpose &amp; Explicit Consent</h4>
+          <p>Your information is used strictly to respond to your property buying or selling enquiry. Every form requires affirmative consent prior to opening WhatsApp.</p>
+          <h4>3. Retention &amp; Your Rights</h4>
+          <p>Under India's Digital Personal Data Protection Act, 2023, you may request access, correction, or deletion of any personal data held by us by emailing <strong>sales@niyanshrealestates.co.in</strong>.</p>`
+      },
+      terms: {
+        title: "Terms & Conditions",
+        html: `
+          <h4>1. Intellectual Property — All Rights Reserved</h4>
+          <p>© 2026 Niyansh Real Estates. All Rights Reserved. All layout code, text, branding, and inline vector illustrations on this website belong to Niyansh Real Estates and may not be copied or redistributed without written permission.</p>
+          <h4>2. Property Information &amp; Due Diligence</h4>
+          <p>Listing descriptions and illustrative graphics are provided for general information and are subject to availability. Buyers are advised to independently verify title deeds, Encumbrance Certificates, and AP RERA / layout approval status prior to financial commitments.</p>
+          <h4>3. Governing Law</h4>
+          <p>These terms are governed by the laws of India, with jurisdiction in East Godavari, Andhra Pradesh.</p>`
+      },
+      refund: {
+        title: "Refund & Cancellation Policy",
+        html: `
+          <h4>1. Enquiry &amp; Website Usage</h4>
+          <p>Submitting an enquiry or browsing listings on this website is free of charge; no online payment is collected on this site.</p>
+          <h4>2. Advance / Token Payments</h4>
+          <p>Any token, booking advance, or facilitation fee paid offline directly between parties or via written agreement is governed strictly by the terms signed on the receipt/agreement of sale.</p>
+          <h4>3. Statutory Government Fees</h4>
+          <p>Stamp duty and registration fees paid to the Government of Andhra Pradesh are subject to official government refund rules.</p>`
+      },
+      grievance: {
+        title: "Grievance Redressal Officer",
+        html: `
+          <p>In accordance with applicable Indian IT and DPDP guidelines, any complaint or data-privacy grievance may be submitted to:</p>
+          <ul>
+            <li><strong>Officer:</strong> Grievance Officer, Niyansh Real Estates</li>
+            <li><strong>Email:</strong> sales@niyanshrealestates.co.in</li>
+            <li><strong>Phone:</strong> +91 70137 95769</li>
+            <li><strong>Address:</strong>  Madhuranagar, Diwancheruvu, Rajanagaram, Rajahmundry, East Godavari – 533296</li>
+            <li><strong>Timeline:</strong> Acknowledgement within 48 hours; resolution typically within 30 days.</li>
+          </ul>`
+      },
+      analytics: {
+        title: "Analytics, Third-Party Embeds & Image Rights",
+        html: `
+          <h4>1. Zero Invasive Trackers</h4>
+          <p>This website does not load third-party advertising pixels, Tailwind Play CDN, Font Awesome CDN, or Google Analytics scripts.</p>
+          <h4>2. External Action Links</h4>
+          <p>External connections are triggered only when you click phone dialer links (<code>tel:</code>), email links (<code>mailto:</code>), or WhatsApp enquiry links (<code>wa.me</code>).</p>
+          <h4>3. Image Attribution</h4>
+          <p>Default property visuals are original inline SVG architectural illustrations created for Niyansh Real Estates and labeled as illustrative. Admin-uploaded photos must be owned or licensed by the uploader.</p>`
+      }
+    };
+
+    function openLegalModal(key) {
+      const data = legalContent[key];
+      if (!data) return;
+      document.getElementById("legalModalTitle").textContent = data.title;
+      document.getElementById("legalModalBody").innerHTML = data.html;
+      document.getElementById("legalModal").classList.add("open");
+    }
+
+    // Cookie Consent
+    function showCookieBanner() {
+      document.getElementById("cookieBanner").classList.add("show");
+    }
+    function setCookieConsent(val) {
+      try { localStorage.setItem("niyansh_cookie_consent", val); } catch {}
+      document.getElementById("cookieBanner").classList.remove("show");
+    }
+
+    // Mobile Menu
+    function toggleMobileMenu() {
+      document.getElementById("mobileDrawer").classList.toggle("open");
+    }
+    function closeMobileMenu() {
+      document.getElementById("mobileDrawer").classList.remove("open");
+    }
+
+    // Scroll Progress & Reveal
+    window.addEventListener("scroll", () => {
+      const doc = document.documentElement;
+      const pct = (doc.scrollTop / (doc.scrollHeight - doc.clientHeight || 1)) * 100;
+      document.getElementById("scrollProgress").style.width = pct + "%";
+    });
+
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => { if (en.isIntersecting) en.target.classList.add("visible"); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+    // 3D Card Tilt & Hero Parallax
+    function bindTiltCards() {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      document.querySelectorAll(".tilt-card").forEach(card => {
+        card.onmousemove = (e) => {
+          const r = card.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - 0.5;
+          const y = (e.clientY - r.top) / r.height - 0.5;
+          card.style.transform = `perspective(900px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg) translateY(-3px)`;
+        };
+        card.onmouseleave = () => { card.style.transform = ""; };
+      });
+    }
+
+    const heroStage = document.getElementById("heroStage");
+    if (heroStage && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.addEventListener("mousemove", (e) => {
+        const x = (e.clientX / window.innerWidth - 0.5) * 14;
+        const y = (e.clientY / window.innerHeight - 0.5) * 10;
+        heroStage.style.transform = `rotateY(${x * 0.4}deg) rotateX(${-y * 0.4}deg)`;
+      });
+    }
+
+    // Close modals on backdrop click
+    document.querySelectorAll(".modal-backdrop").forEach(m => {
+      m.addEventListener("click", e => { if (e.target === m) m.classList.remove("open"); });
+    });
+
+    // Init
+    renderHubs();
+    renderProperties();
+    convertArea();
+    bindTiltCards();
+    try {
+      if (!localStorage.getItem("niyansh_cookie_consent")) showCookieBanner();
+    } catch {}
+  </script>
+</body>
+</html>
